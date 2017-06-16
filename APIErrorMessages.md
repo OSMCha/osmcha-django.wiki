@@ -34,3 +34,5 @@
 `{'detail': 'User can not remove tags from his own feature.'}`
 
 `{'detail': 'User can not remove tags from a feature checked by another user.'}`
+
+Other possible API Exceptions are listed at http://www.django-rest-framework.org/api-guide/exceptions/#api-reference
